@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flowbit · Personal Progress Tracker</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Newsreader:ital@0;1&family=Fraunces:ital@0;1&family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital@0;1&family=Geist:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- React + Babel (pinned) -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+  <template id="__bundler_thumbnail" data-bg-color="#f6f4ef">
+    <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+      <rect width="1200" height="800" fill="#f6f4ef"/>
+      <g transform="translate(600 400)">
+        <rect x="-130" y="-130" width="260" height="260" rx="64" fill="#1a1a1a"/>
+        <path d="M -90 0 C -50 -80, 0 -80, 20 0 S 90 80, 130 0"
+              transform="scale(2.6)"
+              stroke="#f6f4ef" stroke-width="9"
+              fill="none" stroke-linecap="round" stroke-linejoin="round"
+              opacity="0"/>
+        <path d="M -78 0 C -42 -52, 0 -52, 18 0 S 78 52, 96 0"
+              stroke="#f6f4ef" stroke-width="14"
+              fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="9" cy="0" r="11" fill="#d97757"/>
+      </g>
+      <text x="600" y="640" text-anchor="middle"
+            font-family="system-ui, -apple-system, sans-serif"
+            font-weight="700" font-size="56" letter-spacing="-2" fill="#1a1a1a">flowbit</text>
+    </svg>
+  </template>
+  <div id="root"></div>
+
+  <!-- Data + helpers -->
+  <script src="data.js"></script>
+
+  <!-- Components -->
+  <script type="text/babel" src="icons.jsx"></script>
+  <script type="text/babel" src="shared.jsx"></script>
+  <script type="text/babel" src="tweaks-panel.jsx"></script>
+  <script type="text/babel" src="ios-frame.jsx"></script>
+  <script type="text/babel" src="signin.jsx"></script>
+  <script type="text/babel" src="onboarding.jsx"></script>
+  <script type="text/babel" src="dashboard.jsx"></script>
+  <script type="text/babel" src="detail.jsx"></script>
+  <script type="text/babel" src="add-goal.jsx"></script>
+  <script type="text/babel" src="extra-screens.jsx"></script>
+
+  <!-- App shell (must load last) -->
+  <script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
